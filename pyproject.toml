@@ -1,0 +1,11 @@
+[project]
+name = "grasp-appium-python"
+version = "0.1.0"
+description = "Appium python API demos via learning tests"
+requires-python = ">=3.13"
+dependencies = [
+    "appium-python-client>=5.2.4",
+]
+
+[project.scripts]
+launch-inspector = "src.main.utils.appium_inspector_launcher:main"
